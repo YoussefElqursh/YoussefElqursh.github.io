@@ -4,7 +4,7 @@ Responsive personal portfolio built with Flutter Web. It presents Youssef's mobi
 
 ## Website
 
-The site is served at [craftechy.me](https://craftechy.me/). The `CNAME` file maps this deployment to the custom domain.
+The site is served at [youssefelqursh.github.io](https://youssefelqursh.github.io/). The `CNAME` file maps this deployment to the custom domain.
 
 ## Deployment contents
 
