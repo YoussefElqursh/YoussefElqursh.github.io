@@ -1,24 +1,11 @@
-# Youssef Elqursh's Portfolio
+# Youssef Elqursh — Portfolio
 
-Welcome to my personal website! Here you'll find information about my projects, skills, and how to contact me.
+Responsive personal portfolio built with Flutter Web. It presents Youssef's mobile application development experience, selected projects, skills, services, and contact links.
 
-## About Me
-I am Youssef Elqursh, a passionate developer with experience in web development and software engineering. I enjoy building dynamic and beautiful web applications.
+## Website
 
-## Projects
-- **Project 1**: Description of project 1.
-- **Project 2**: Description of project 2.
-- **Project 3**: Description of project 3.
+The site is served at [craftechy.me](https://craftechy.me/). The `CNAME` file maps this deployment to the custom domain.
 
-## Skills
-- JavaScript
-- HTML/CSS
-- React
-- Node.js
+## Deployment contents
 
-## Contact
-Feel free to reach out to me at: [your-email@example.com]
-
----
-
-_Last updated on 2026-04-26 10:17:42 UTC_
+This folder contains the compiled Flutter Web release. The source project and build workflow are maintained in the Portfolio repository; deploy a fresh `build/web` output here when publishing an update.
