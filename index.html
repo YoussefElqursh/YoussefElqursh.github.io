@@ -131,28 +131,16 @@
   </div>
 
   <script>
-    window.addEventListener('load', function(ev) {
-      _flutter.loader.load({
-        onEntrypointLoaded: async function(engineInitializer) {
-          const appRunner = await engineInitializer.initializeEngine();
+    window.addEventListener('flutter-first-frame', function() {
+      const loadingScreen = document.getElementById('loading_screen');
+      if (!loadingScreen) return;
 
-          await appRunner.runApp();
-
-          // Smoothly remove splash screen after app is ready
-          const loadingScreen = document.getElementById('loading_screen');
-          if (loadingScreen) {
-            setTimeout(() => {
-              loadingScreen.classList.add('fade-out');
-              
-              // Remove from DOM after transition finishes
-              setTimeout(() => {
-                loadingScreen.remove();
-              }, 800);
-            }, 200);
-          }
-        }
-      });
+      loadingScreen.classList.add('fade-out');
+      setTimeout(() => loadingScreen.remove(), 800);
     });
   </script>
+
+  <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
+
