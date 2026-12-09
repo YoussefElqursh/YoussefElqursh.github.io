@@ -1,11 +1,11 @@
 {
-    "name": "Youssef Elqursh | Portfolio",
+    "name": "Youssef Ramadan | Mobile Application Developer",
     "short_name": "Youssef Portfolio",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0A0612",
-    "theme_color": "#623FBD",
-    "description": "Flutter and mobile application development portfolio of Youssef Elqursh.",
+    "background_color": "#09080F",
+    "theme_color": "#7C5CFF",
+    "description": "Portfolio of Youssef Ramadan (Youssef Elqursh) — Mobile Application Developer specializing in Flutter, Dart, Kotlin, and Jetpack Compose.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
